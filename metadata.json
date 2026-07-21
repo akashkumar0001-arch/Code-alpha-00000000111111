@@ -1,0 +1,6 @@
+{
+  "name": "Code-Alpha",
+  "description": "A premium social media platform featuring posts, comments, stories, direct messaging, user profiles, and interactive features like bookmarks and reactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
